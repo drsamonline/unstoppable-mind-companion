@@ -2,6 +2,12 @@
 
 # The Unstoppable Mind — Companion App
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="unstoppable-mind-companion — An offline companion to The Unstoppable Mind — the book's key points, exercises, a 7-day challenge and flashcards." width="100%">
+</p>
+<!-- visual:end -->
+
 <!-- shot:start -->
 
 ![Screenshot](docs/shot.png)
@@ -26,7 +32,6 @@
 </div>
 
 ---
-
 
 [![Live app](badges/live.svg)](https://drsamonline.github.io/unstoppable-mind-companion/play/)
 [![Licence: Free to Use](badges/licence.svg)](LICENSE)
