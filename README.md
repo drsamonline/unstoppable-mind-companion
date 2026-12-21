@@ -131,3 +131,10 @@ You may use, copy and share this app freely, with attribution. Please do not sel
 *The Unstoppable Mind* ties every claim to a named source. This app carries only the conclusions; for the arguments and the sources, read the book.
 
 <p align="center"><sub>Made for readers of <em>The Unstoppable Mind</em>.</sub></p>
+
+## Tests
+
+```
+node test-node.js
+0 passed, 1 failed
+```
