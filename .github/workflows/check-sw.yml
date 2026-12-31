@@ -1,0 +1,26 @@
+name: check-sw
+
+# The offline-shell check on its own: every file the page loads is in the worker's cache list.
+# It sits apart from the five gate-kit checks because those include `claims`, which runs the WebKit
+# suite this repository's runner cannot start — this check has no such dependency and should not wait
+# for that one to be fixed.
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  check-sw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: node tools/check-sw.mjs
